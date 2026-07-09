@@ -3,6 +3,14 @@
   
   <h1>Hi there, I'm ROHit! 👋</h1>
   <p><code>Tech Enthusiast & Developer // Building Minimal & Optimized Digital Spaces</code></p>
+
+  <br>
+
+  [![Nothing Space](https://img.shields.io/badge/Nothing_Space-000000?style=for-the-badge&logo=planetscale&logoColor=white)](https://nothingtools.github.io/)
+  &nbsp; 🤝 &nbsp;
+  <a href="https://nothingfirmware.github.io/">
+    <img src="https://img.shields.io/badge/Nothing_Firmware-000000?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Nothing Firmware">
+  </a>
 </div>
 
 ---
@@ -13,15 +21,20 @@ Welcome to my digital space! I am passionate about creating clean, zero-bloat we
 
 ---
 
-### 📌 Overview
+## 📌 Featured Projects
 
-* [![Nothing Space](https://img.shields.io/badge/Nothing_Space-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nothingtools/nothingtools.github.io) : The ultimate all-in-one hub for Nothing Phone and CMF users. Explore Nothing OS OTA updates, firmware files, and community tools.
+* **[![Nothing Space](https://img.shields.io/badge/Nothing_Space-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nothingtools/nothingtools.github.io)** : The ultimate all-in-one hub for Nothing Phone and CMF users. Explore Nothing OS OTA updates, firmware files, service centre info, and official products. Elevate your device with depth effect wallpapers, KLWP themes, auto-generated AI walls, camera presets, ringtones, and custom layouts. Plus, unlock useful community tools.
   
-* [![Nothing Firmware](https://img.shields.io/badge/Nothing_Firmware-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nothingfirmware/nothingfirmware.github.io) : An independent, centralized telemetry dashboard engineered to track software rollouts, system application updates, and firmware logs.
+* **[![Nothing Firmware](https://img.shields.io/badge/Nothing_Firmware-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nothingfirmware/nothingfirmware.github.io)** : An independent, centralized telemetry dashboard engineered to track software rollouts, system application updates, and firmware logs across the digital ecosystem in real-time. Designed with a strict adherence to minimalism, the platform provides real-time, synchronized update data without the overhead of heavy frameworks or intrusive trackers.
 
 ---
 
-### ⚡ Technical Stack & Capabilities
+## ⚡ Technical Stack & Capabilities
+
+* **Automated Data Pipeline:** Utilizes dynamic XML feed synchronization to fetch and render the latest release payloads instantly.
+* **Ecosystem Agnostic:** A unified tracking framework covering all OS branches, core system applications, and wearable digital infrastructure.
+* **Zero-Bloat Frontend:** Built strictly on vanilla web standards. No dependencies, no framework overhead, ensuring sub-second load times.
+* **Responsive Typography:** Interface governed by geometric precision using `Inter` and `JetBrains Mono` for maximum data legibility.
 
 ```text
 ⚙️ Frameworks : Vanilla JS (ES6+), Semantic HTML5, CSS3
