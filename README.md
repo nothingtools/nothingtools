@@ -2,7 +2,8 @@
   <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="160" alt="PC Guy GIF">
   
   <h1>Hi there, I'm ROHit! 👋</h1>
-  <p><code>Tech Enthusiast & Developer // Building Minimal & Optimized Digital Spaces</code></p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1800&color=FFFFFF&center=true&vCenter=true&width=700&lines=Independent+Community+Driven+Project;OTA+Tracking+%E2%80%A2+Firmware+Logs;Wallpapers+%E2%80%A2+Service+Centre+%E2%80%A2+Playground;Minimal+%7C+Fast+%7C+Open+Source">
+
 
   <br>
 
